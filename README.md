@@ -4,6 +4,10 @@ A Zen Browser mod that uses one clean, mobile-style progress line in the top bar
 
 The indicator appears only while the selected tab is loading. It uses Zen's built-in loading state, so no script or extra permissions are needed. Keep Zen's **Loading indicator** preference enabled for the mod to work.
 
+## Preview
+
+![Better Load preview](preview.gif)
+
 ## Install
 
 The mod is intended for Zen's Mods catalog. Until it is listed there, use the CSS in `chrome.css` with Zen's local mod stylesheet editor.
