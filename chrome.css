@@ -3,7 +3,7 @@
  * Change this value to any CSS colour you like, e.g. #8b5cf6 or rgb(0 200 255).
  */
 :root {
-  --better-load-color: white;
+  --better-load-color: var(--mod-better_load-color, white);
 }
 
 #zen-loading-progress-bar {

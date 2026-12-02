@@ -1,0 +1,9 @@
+[
+  {
+    "property": "mod.better_load.color",
+    "label": "Loader color",
+    "type": "string",
+    "defaultValue": "white",
+    "placeholder": "e.g. #8b5cf6 or rgb(0 200 255)"
+  }
+]
