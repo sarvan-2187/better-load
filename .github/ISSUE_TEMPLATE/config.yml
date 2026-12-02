@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Troubleshooting guide
+    url: https://github.com/sarvan-2187/better-load/blob/main/TROUBLESHOOTING.md
+    about: Review common installation, compatibility, color, and motion issues before opening an issue.

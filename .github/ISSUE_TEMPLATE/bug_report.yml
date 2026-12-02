@@ -1,0 +1,65 @@
+name: Bug report
+description: Report a reproducible problem with Better Load.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a problem. Before filing, please review the troubleshooting guide in the README.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+      placeholder: The loading line does not appear when...
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Install Better Load
+        2. Open ...
+        3. Navigate to ...
+    validations:
+      required: true
+  - type: input
+    id: zen-version
+    attributes:
+      label: Zen version
+      placeholder: e.g. 1.0.0-b.0
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: e.g. Windows 11 24H2
+    validations:
+      required: true
+  - type: dropdown
+    id: install-method
+    attributes:
+      label: Installation method
+      options:
+        - Zen Mods Registry
+        - Local stylesheet
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Other UI-related mods
+      description: List other enabled mods that change the toolbar, tabs, or loading indicator, or write "None".
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or recordings
+      description: Drag and drop visual evidence here, if available.
+
