@@ -1,0 +1,65 @@
+/*
+ * Better Load — a mobile-style progress line for Zen's top bar.
+ * Change this value to any CSS colour you like, e.g. #8b5cf6 or rgb(0 200 255).
+ */
+:root {
+  --better-load-color: white;
+}
+
+#zen-loading-progress-bar {
+  position: fixed !important;
+  inset: 0 0 auto !important;
+  width: 100vw !important;
+  height: 3px !important;
+  min-height: 3px !important;
+  border-radius: 0 !important;
+  transform: none !important;
+  transform-origin: left center !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  animation: none !important;
+  z-index: 9999 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+}
+
+/* Zen adds this attribute once a navigation takes longer than a moment. */
+#zen-loading-progress-bar[long-load="true"] {
+  background: transparent !important;
+}
+
+#zen-loading-progress-bar::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 auto 0 -36% !important;
+  width: 36% !important;
+  height: 100% !important;
+  opacity: 1 !important;
+  border-radius: inherit !important;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    color-mix(in srgb, var(--better-load-color) 45%, transparent) 18%,
+    var(--better-load-color) 50%,
+    color-mix(in srgb, var(--better-load-color) 45%, transparent) 82%,
+    transparent 100%
+  ) !important;
+  box-shadow: 0 0 10px color-mix(in srgb, var(--better-load-color) 75%, transparent) !important;
+  animation: better-load-sweep 950ms cubic-bezier(.42, 0, .2, 1) infinite !important;
+}
+
+@keyframes better-load-sweep {
+  to {
+    transform: translateX(390%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #zen-loading-progress-bar::before {
+    animation: none !important;
+    inset-inline-start: 0 !important;
+    width: 55% !important;
+    background: var(--better-load-color) !important;
+    box-shadow: none !important;
+  }
+}

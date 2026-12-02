@@ -1,0 +1,15 @@
+{
+  "id": "c6c031a2-16aa-43a8-a20a-4a2d36e154c0",
+  "name": "Better Load",
+  "description": "A clean, mobile-style progress line for loading tabs in Zen's top bar.",
+  "homepage": "https://github.com/sarvan-2187/better-load",
+  "style": "https://raw.githubusercontent.com/sarvan-2187/better-load/main/chrome.css",
+  "readme": "https://raw.githubusercontent.com/sarvan-2187/better-load/main/README.md",
+  "author": "sarvan-2187",
+  "version": "1.1.0",
+  "tags": [
+    "loading",
+    "minimal",
+    "top-bar"
+  ]
+}
